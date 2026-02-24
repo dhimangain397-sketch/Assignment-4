@@ -60,8 +60,7 @@
 }
 
 .filter-section .button {
-    /* background-color: #3B82F6;
-    color: #FFFFFF; */
+    color: #64748B;
     border-radius: 6px;
     padding: 10px 32px;
     margin-right: 6px;
@@ -82,9 +81,6 @@
 
 }
 
-.hidden-card img {
-
-}
 
 .card {
     border: 2px solid #F1F2F4;
