@@ -68,10 +68,29 @@
     border: transparent;
 }
 
+.hidden {
+    display: none;
+}
+
+.hidden-card {
+    border: 2px solid #F1F2F4;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 150px 0;
+
+}
+
+.hidden-card img {
+
+}
+
 .card {
     border: 2px solid #F1F2F4;
     border-radius: 6px;
     padding: 20px;
+    margin-bottom: 20px;
 }
 
 .card-top {
