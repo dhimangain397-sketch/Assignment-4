@@ -1,0 +1,209 @@
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.heading-1 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #002C5C;
+}
+
+.heading-card-area {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.heading-card {
+    border: 2px solid #F1F2F4;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.heading-card span {
+    font-size: 24px;
+    font-weight: 700;
+    color: #002C5C;
+
+}
+
+.heading-card:nth-child(2) span {
+    color: #10B981;
+}
+
+.heading-card:nth-child(3) span {
+    color: #EF4444;
+}
+
+.hr {
+    margin: 40px 0;
+}
+
+.filter-title {
+    display: flex;
+    justify-content: space-between;
+}
+
+.filter-title p {
+    font-size: 26px;
+    color: #64748B;
+}
+
+.folter-heading {
+    color: #002C5C;
+}
+
+.filter-section {
+    margin-bottom: 20px;
+    
+}
+
+.filter-section .button {
+    /* background-color: #3B82F6;
+    color: #FFFFFF; */
+    border-radius: 6px;
+    padding: 10px 32px;
+    margin-right: 6px;
+    border: transparent;
+}
+
+.card {
+    border: 2px solid #F1F2F4;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.card-top h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #002C5C;
+}
+
+.card-top button {
+    border: none;
+    background-color: transparent;
+}
+
+.list {
+    width: 25%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.card ul li {
+    color: #64748B;
+}
+
+.card .not-applied {
+    background-color: #F1F2F4;
+    padding: 10px 25px;
+    border-radius: 6px;
+    border: none;
+    font-size: 18px;
+    color: #002C5C;
+}
+
+.button-grup .interview {
+    border: 2px solid #10B981;
+    padding: 10px 25px;
+    color: #10B981;
+    border-radius: 6px;
+}
+
+.button-grup .Rejected {
+    border: 2px solid #EF4444;
+    color: #EF4444;
+    border-radius: 6px;
+    padding: 10px 25px;
+
+}
+
+
+
+/* --- Responsive Adjustments --- */
+
+@media (max-width: 1224px) {
+    .list {
+        width: 100%; 
+        flex-direction: column; 
+        gap: 8px;
+        margin-bottom: 10px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    
+    .filter-section {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 12px;
+        -webkit-overflow-scrolling: touch;
+        
+        scrollbar-width: none; 
+    }
+
+    .filter-section::-webkit-scrollbar {
+        display: none;
+    }
+
+    .filter-section .button {
+        padding: 8px 20px;
+        font-size: 14px;
+        flex: 0 0 auto;
+    }
+
+    .list {
+        width: 100%; 
+        flex-direction: column; 
+        gap: 8px;
+        margin-bottom: 10px;
+    }
+
+}
+
+@media (max-width: 425px) {
+    .card {
+        padding: 16px;
+    }
+
+    .list {
+        width: 100%; 
+        flex-direction: column; 
+        gap: 8px;
+        margin-bottom: 10px;
+    }
+
+    .card .not-applied {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .button-grup {
+        flex-direction: column; 
+        width: 100%;
+        gap: 10px;
+    }
+
+    .button-grup .interview, 
+    .button-grup .Rejected {
+        width: 100%; 
+        text-align: center;
+        padding: 12px; 
+        margin: 6px 0;
+    }
+}
+
+
+
+
+
